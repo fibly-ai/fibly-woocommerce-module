@@ -1,0 +1,17 @@
+{
+    "name": "fibly-ai/fibly-woocommerce-module",
+    "description": "Fibly widget and WooCommerce connection for WordPress.",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "require-dev": {
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "lint": "phpcs"
+    }
+}

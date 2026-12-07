@@ -1,0 +1,72 @@
+# Copyright (C) 2026 Fibly
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T15:41:45+00:00\n"
+"Project-Id-Version: Fibly 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/fibly-ai/fibly-woocommerce-module/issues\n"
+"X-Domain: fibly\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: fibly.php:3
+#: fibly.php:9
+#: fibly.php:198
+#: fibly.php:199
+msgid "Fibly"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fibly.php:4
+msgid "https://github.com/fibly-ai/fibly-woocommerce-module"
+msgstr ""
+
+#. Description of the plugin
+#: fibly.php:5
+msgid "Adds the Fibly AI customer support widget to your site and connects your WooCommerce store to Fibly."
+msgstr ""
+
+#. Author URI of the plugin
+#: fibly.php:10
+msgid "https://fibly.pl"
+msgstr ""
+
+#: fibly.php:154
+msgid "Widget"
+msgstr ""
+
+#: fibly.php:158
+msgid "Enable widget"
+msgstr ""
+
+#: fibly.php:186
+msgid "Show the Fibly widget on every page of your site."
+msgstr ""
+
+#: fibly.php:245
+#: fibly.php:255
+msgid "Connect to Fibly"
+msgstr ""
+
+#: fibly.php:246
+msgid "Connect your WooCommerce store so the Fibly bot can answer customer questions about their orders, product stock and shipment tracking."
+msgstr ""
+
+#: fibly.php:247
+msgid "The button opens the Fibly dashboard with your store address filled in. After you log in, WooCommerce asks you to approve read-only access for Fibly. Fibly cannot change orders, products or settings in your store."
+msgstr ""
+
+#: fibly.php:250
+msgid "Connecting WooCommerce requires your site to use HTTPS. Switch your site address to https:// to connect your store. The widget works without it."
+msgstr ""
+
+#: fibly.php:272
+msgid "Settings"
+msgstr ""
