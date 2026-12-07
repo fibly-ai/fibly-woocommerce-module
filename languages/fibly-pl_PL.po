@@ -1,0 +1,74 @@
+# Polish translation of the Fibly plugin.
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Last-Translator: Fibly\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-07 16:45+0100\n"
+"POT-Creation-Date: 2026-12-07T15:41:45+00:00\n"
+"Project-Id-Version: Fibly 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/fibly-ai/fibly-woocommerce-module/issues\n"
+"X-Domain: fibly\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: fibly.php:3
+#: fibly.php:9
+#: fibly.php:198
+#: fibly.php:199
+msgid "Fibly"
+msgstr "Fibly"
+
+#. Plugin URI of the plugin
+#: fibly.php:4
+msgid "https://github.com/fibly-ai/fibly-woocommerce-module"
+msgstr "https://github.com/fibly-ai/fibly-woocommerce-module"
+
+#. Description of the plugin
+#: fibly.php:5
+msgid "Adds the Fibly AI customer support widget to your site and connects your WooCommerce store to Fibly."
+msgstr "Dodaje widżet obsługi klienta Fibly AI do Twojej strony i łączy Twój sklep WooCommerce z Fibly."
+
+#. Author URI of the plugin
+#: fibly.php:10
+msgid "https://fibly.pl"
+msgstr "https://fibly.pl"
+
+#: fibly.php:154
+msgid "Widget"
+msgstr "Widżet"
+
+#: fibly.php:158
+msgid "Enable widget"
+msgstr "Włącz widżet"
+
+#: fibly.php:186
+msgid "Show the Fibly widget on every page of your site."
+msgstr "Wyświetlaj widżet Fibly na każdej stronie Twojej witryny."
+
+#: fibly.php:245
+#: fibly.php:255
+msgid "Connect to Fibly"
+msgstr "Połącz z Fibly"
+
+#: fibly.php:246
+msgid "Connect your WooCommerce store so the Fibly bot can answer customer questions about their orders, product stock and shipment tracking."
+msgstr "Połącz swój sklep WooCommerce, aby bot Fibly mógł odpowiadać na pytania klientów o ich zamówienia, dostępność produktów i śledzenie przesyłek."
+
+#: fibly.php:247
+msgid "The button opens the Fibly dashboard with your store address filled in. After you log in, WooCommerce asks you to approve read-only access for Fibly. Fibly cannot change orders, products or settings in your store."
+msgstr "Przycisk otwiera panel Fibly z wpisanym adresem Twojego sklepu. Po zalogowaniu WooCommerce poprosi Cię o zatwierdzenie dostępu Fibly tylko do odczytu. Fibly nie może zmieniać zamówień, produktów ani ustawień Twojego sklepu."
+
+#: fibly.php:250
+msgid "Connecting WooCommerce requires your site to use HTTPS. Switch your site address to https:// to connect your store. The widget works without it."
+msgstr "Połączenie WooCommerce wymaga, aby Twoja strona używała HTTPS. Zmień adres strony na https://, aby połączyć sklep. Widżet działa również bez tego."
+
+#: fibly.php:272
+msgid "Settings"
+msgstr "Ustawienia"
